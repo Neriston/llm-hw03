@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.DS_Store
+data/
+adapters/
+runs/
+checkpoints/
+*.partial
+*.safetensors
+*.zip
+*.log
+.ipynb_checkpoints/

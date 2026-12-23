@@ -1,0 +1,10 @@
+# Python 3.11. CUDA T4 / Colab
+torch==2.14.1
+transformers==5.27.0
+trl==1.19.0
+peft==0.22.0
+accelerate==1.16.0
+datasets==5.2.0
+safetensors==0.8.0
+fla-core==0.6.1 ; sys_platform == "linux"
+bitsandbytes==0.51.0 ; sys_platform == "linux"

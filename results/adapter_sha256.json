@@ -1,0 +1,5 @@
+{
+  "adapters/midpoint/adapter_config.json": "5556f033e7bbadf3aa66203ab799b56b5b98630fb4ee164885af05bb88cbcbe3",
+  "adapters/midpoint/adapter_model.safetensors": "a90f41cbcf334f03f9bf4be71ed67d061a25a3657ef3a63656adf8edcee1e8d1",
+  "adapters/midpoint/README.md": "71743f8af61e7093604f8cd9656f171ae9cb42a1b9938b379ef7dd5c74ff8e50"
+}

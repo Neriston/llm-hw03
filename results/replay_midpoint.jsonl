@@ -1,0 +1,24 @@
+{"id": "t_0061", "calls": [{"name": "stock_get_stock_quote_type_data", "arguments": {"symbol": "TSLA", "region": "US"}}, {"name": "stock_get_stock_quote_type_data", "arguments": {"symbol": "VOW", "region": "DE"}}]}
+{"id": "t_0164", "calls": []}
+{"id": "t_0258", "calls": [{"name": "company_info", "arguments": {"q": "MSFT"}}, {"name": "company_info", "arguments": {"q": "AMZN"}}]}
+{"id": "t_0488", "calls": [{"name": "rgb_to_hsl", "arguments": {"r": 0, "g": 0, "b": 255}}]}
+{"id": "t_0263", "calls": [{"name": "is_armstrong_number", "arguments": {"num": 153}}, {"name": "binary_search", "arguments": {"arr": [1, 5, 10, 15, 20, 25], "target": 25}}]}
+{"id": "t_0332", "calls": [{"name": "theme_detail", "arguments": {"dtid": 556677}}, {"name": "theme_detail", "arguments": {"dtid": 889900}}, {"name": "theme_detail", "arguments": {"dtid": 223344}}]}
+{"id": "t_0441", "calls": [{"name": "fetch_track_details", "arguments": {"track_id": "6y0igZArWnL6O91FH8sXDh"}}]}
+{"id": "t_0053", "calls": [{"name": "find_first_non_repeating_char", "arguments": {"s": "alphabet"}}, {"name": "generate_random_string", "arguments": {"length": 12, "uppercase": false, "lowercase": true, "digits": false, "special_chars": false}}]}
+{"id": "t_0453", "calls": [{"name": "convert_cooking_measurements", "arguments": {"quantity": 1.5, "from_unit": "cup", "to_unit": "gram", "item": "flour"}}]}
+{"id": "t_0115", "calls": [{"name": "get_ios_app", "arguments": {"is_id": "504799998"}}, {"name": "get_ios_app", "arguments": {"is_id": "885256633"}}]}
+{"id": "t_0459", "calls": [{"name": "drink_by_id", "arguments": {"is_id": "24680"}}, {"name": "search_foods_using_keywords", "arguments": {"query": "beef", "brandowner": "Ghana Food Recipe", "pagesize": "10", "pagenumber": "1"}}, {"name": "menudetails", "arguments": {"lang": "es", "is_id": "13579"}}]}
+{"id": "t_0308", "calls": [{"name": "neuronal_activity_rate", "arguments": {"synaptic_input_rate": 50, "synaptic_weight": 1.5, "decay_constant": 0.2}}]}
+{"id": "t_0319", "calls": [{"name": "get_specific_pizza", "arguments": {"is_id": 501}}, {"name": "get_specific_pizza", "arguments": {"is_id": 502}}, {"name": "get_specific_pizza", "arguments": {"is_id": 503}}]}
+{"id": "t_0285", "calls": [{"name": "shares_float", "arguments": {"symbol": "FB"}}, {"name": "all_crypto", "arguments": {"lang": "es"}}]}
+{"id": "t_0216", "calls": [{"name": "capture_screenshot", "arguments": {"url": "https://techblog.example.com"}}, {"name": "capture_screenshot", "arguments": {"url": "https://fashionblog.example.com"}}]}
+{"id": "t_0402", "calls": [{"name": "webcams_list_category_category_category", "arguments": {"category": "Stadiums,Arenas,Race Tracks", "lang": "ru", "show": "webcams:image,location"}}]}
+{"id": "t_0294", "calls": [{"name": "time", "arguments": {"callback": "timeInfo1"}}, {"name": "time", "arguments": {"callback": "timeInfo2"}}, {"name": "time", "arguments": {"callback": "timeInfo3"}}]}
+{"id": "t_0281", "calls": [{"name": "listofallcircuitswithinaraceinayear", "arguments": {"round": "1", "year": "2020"}}]}
+{"id": "t_0432", "calls": [{"name": "get_a_conversation_turn", "arguments": {"is_id": 101}}, {"name": "get_a_conversation_turn", "arguments": {"is_id": 102}}]}
+{"id": "t_0375", "calls": []}
+{"id": "t_0398", "calls": [{"name": "calculate_quarterly_dividend", "arguments": {"total_dividend": 20000, "num_shares": 5000}}, {"name": "matrix_multiply", "arguments": {"matrix_a": [[1, 2, 3], [4, 5, 6]], "matrix_b": [[7, 8], [9, 10], [11, 12]]}}, {"name": "create_histogram", "arguments": {"data": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "bins": 4}}]}
+{"id": "t_0394", "calls": [{"name": "shazam_songs_get_details", "arguments": {"is_id": "12345", "locale": "fr"}}]}
+{"id": "t_0252", "calls": [{"name": "triage_virtual", "arguments": {"is_id": "XYZ789"}}]}
+{"id": "t_0385", "calls": [{"name": "find_majority_element", "arguments": {"nums": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10, 10, 10, 10]}}, {"name": "remove_duplicates", "arguments": {"lst": [1, 1, 2, 2, 3, 3]}}]}
